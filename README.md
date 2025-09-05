@@ -40,23 +40,12 @@ A modern React-based frontend application for LeetCode-style coding platform, bu
    ```bash
    npm install
    ```
-
-3. **Environment Configuration**
-   ```bash
-   cp env.example .env
-   ```
-   
-   Edit `.env` file:
-   ```env
-   VITE_API_BASE_URL=http://localhost:3001/api
-   ```
-
-4. **Start development server**
+3. **Start development server**
    ```bash
    npm run dev
    ```
 
-5. **Build for production**
+4. **Build for production**
    ```bash
    npm run build
    ```
